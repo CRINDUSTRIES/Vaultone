@@ -247,7 +247,7 @@ function AddTransactionModal({ visible, onClose, onCreated }: any) {
 
 const styles = StyleSheet.create({
   root: { flex: 1, backgroundColor: theme.surface },
-  scroll: { padding: spacing.lg, paddingBottom: spacing.xxxl },
+  scroll: { padding: spacing.lg, paddingBottom: 140 },
   header: { flexDirection: "row", alignItems: "center", justifyContent: "space-between", marginBottom: spacing.lg },
   hello: { color: theme.onSurface, fontSize: fs.xxl, fontWeight: "800" },
   sub: { color: theme.onSurfaceSecondary, fontSize: fs.base, marginTop: 2 },
