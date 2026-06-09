@@ -1,0 +1,170 @@
+{
+  "app_name": "VaultBusiness",
+  "personality": "7 Dark-First Utility structure with 6 Glass/Luxe polish",
+  "personality_one_liner": "A highly scannable, deeply professional dark-mode command center for managing finances and business operations with clarity and trust.",
+  "color": {
+    "surface": "#121212",
+    "onSurface": "#F3F4F6",
+    "surfaceSecondary": "#1C1C1E",
+    "onSurfaceSecondary": "#A1A1AA",
+    "surfaceTertiary": "#27272A",
+    "onSurfaceTertiary": "#D4D4D8",
+    "surfaceInverse": "#F9FAFB",
+    "onSurfaceInverse": "#18181B",
+    "brand": "#059669",
+    "brandPrimary": "#10B981",
+    "onBrandPrimary": "#022C22",
+    "brandSecondary": "#34D399",
+    "onBrandSecondary": "#022C22",
+    "brandTertiary": "#064E3B",
+    "onBrandTertiary": "#6EE7B7",
+    "success": "#10B981",
+    "onSuccess": "#022C22",
+    "warning": "#F59E0B",
+    "onWarning": "#451A03",
+    "error": "#EF4444",
+    "onError": "#450A0A",
+    "info": "#6B7280",
+    "onInfo": "#F9FAFB",
+    "border": "#27272A",
+    "borderStrong": "#3F3F46",
+    "divider": "#27272A"
+  },
+  "typography": {
+    "displayFontFamily": "Satoshi",
+    "textFontFamily": "Geist",
+    "scale": {
+      "sm": 12,
+      "base": 14,
+      "lg": 16,
+      "xl": 20,
+      "2xl": 24
+    }
+  },
+  "spacing": {
+    "rule": "Use generous padding inside cards, but keep layout structural. Use dividers over shadows for separation.",
+    "xs": 4,
+    "sm": 8,
+    "md": 12,
+    "lg": 16,
+    "xl": 24,
+    "2xl": 32,
+    "3xl": 48
+  },
+  "radius_tokens": {
+    "sm": 6,
+    "md": 12,
+    "lg": 20,
+    "pill": 999
+  },
+  "shadow_tier": 0,
+  "navigation": "bottom_tabs",
+  "icon_set": "Phosphor",
+  "glassmorphism": {
+    "enabled": true,
+    "do's": [
+      "Use glass for bottom tab bar and sticky headers over scrolling content",
+      "Use glass for floating action buttons or modal scrims"
+    ],
+    "dont's": [
+      "Do not use glass for dense data cards or standard list rows",
+      "Do not overuse blur to the point it impacts scannability"
+    ]
+  },
+  "platform_libraries": {
+    "glass": {
+      "ios": "expo-glass-effect",
+      "android": "expo-blur",
+      "low_end_android_fallback": "solid surfaceSecondary"
+    },
+    "image": "expo-image",
+    "blur": "expo-blur",
+    "bottom_sheet": "@gorhom/bottom-sheet",
+    "animation": "react-native-reanimated",
+    "gesture": "react-native-gesture-handler"
+  },
+  "screens": [
+    {
+      "name": "Auth",
+      "purpose": "Secure entry point with email/password and optional biometric unlock.",
+      "states": {
+        "loading": "Spinner on brand CTA",
+        "empty": "N/A",
+        "error": "Inline text below inputs"
+      },
+      "layout": "Minimalist centered form. Abstract dark texture background behind the form container. Large readable inputs. Primary action pinned or clearly visible."
+    },
+    {
+      "name": "Dashboard",
+      "purpose": "Financial overview, key metrics, and recent activity at a glance.",
+      "states": {
+        "loading": "Skeleton cards for balances",
+        "empty": "N/A",
+        "error": "Error boundary card with retry"
+      },
+      "layout": "Hero section with total balances and a subtle brandTertiary background. Segmented controls or tabs for different accounts. Scrollable list of recent transactions. Sticky bottom tab bar."
+    },
+    {
+      "name": "Transactions",
+      "purpose": "Detailed tracking of expenses and incomes with categorization.",
+      "states": {
+        "loading": "Skeleton list",
+        "empty": "Illustration of a wallet with 'No transactions yet'",
+        "error": "Error state with retry button"
+      },
+      "layout": "List view heavily relying on typography for amounts. Incomes in onSurface, expenses in muted colors or with minus signs. Filter chips at the top."
+    },
+    {
+      "name": "Vault",
+      "purpose": "Secure document storage, contracts, and AI summaries.",
+      "states": {
+        "loading": "Skeleton grid",
+        "empty": "Illustration of a secure vault, 'Upload your first document'",
+        "error": "Error message"
+      },
+      "layout": "Grid of document cards. Each card shows an icon or preview, title, and date. Floating action button for uploading new documents. Detail view shows AI summary in a dedicated block."
+    },
+    {
+      "name": "Invoices",
+      "purpose": "Manage, create, and send business invoices.",
+      "states": {
+        "loading": "Skeleton list",
+        "empty": "Illustration of an invoice, 'Create your first invoice'",
+        "error": "Error message"
+      },
+      "layout": "List of invoices with status badges (Paid, Pending, Overdue). Status badges use success/warning/error colors on surfaceTertiary. Floating action button to create."
+    }
+  ],
+  "images": {
+    "auth_background": {
+      "url": "https://images.unsplash.com/photo-1585314062340-f1a5a7c9328d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzF8MHwxfHNlYXJjaHwxfHwlMjJhYnN0cmFjdCUyMGRhcmslMjBncmF5JTIwdGV4dHVyZSUyMG1pbmltYWxpc3QlMjJ8ZW58MHx8fHwxNzgxMDQ3MTQ4fDA&ixlib=rb-4.1.0&q=85",
+      "alt": "Abstract dark gray texture"
+    },
+    "user_avatar": {
+      "url": "https://images.unsplash.com/photo-1652471943570-f3590a4e52ed?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzl8MHwxfHNlYXJjaHwxfHwlMjJidXNpbmVzcyUyMHByb2Zlc3Npb25hbCUyMGhlYWRzaG90JTIyfGVufDB8fHx8MTc4MTA0NzE0OHww&ixlib=rb-4.1.0&q=85",
+      "alt": "Business professional headshot"
+    },
+    "vault_empty": {
+      "url": "https://images.unsplash.com/photo-1521791055366-0d553872125f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjV8MHwxfHNlYXJjaHwxfHwlMjJsZWdhbCUyMGRvY3VtZW50JTIwY29udHJhY3QlMjBhYnN0cmFjdCUyMnxlbnwwfHx8fDE3ODEwNDcxNDh8MA&ixlib=rb-4.1.0&q=85",
+      "alt": "Person signing document"
+    }
+  },
+  "haptics": {
+    "primary_button_press": "impactMedium",
+    "tab_change": "selection",
+    "toggle_switch": "impactLight",
+    "success_action": "notificationSuccess",
+    "error_action": "notificationError"
+  },
+  "instructions_to_main_agent": [
+    "Strictly follow the Dark-First Utility guidelines: Do not use pure black, stick to the provided off-black (#121212) and elevated gray surfaces (#1C1C1E, #27272A).",
+    "Use Emerald Green (#10B981) for primary actions and success states. BANNED: All blues, indigos, purples.",
+    "Typography: Use 'Satoshi' for display/metrics for clear scannability, and 'Geist' for readable body text.",
+    "Data density: Use clear grouping, generous spacing, and dividers (#27272A) instead of heavy shadows to separate cards.",
+    "Implement glassmorphism selectively: Use 'expo-blur' for the bottom tab bar and sticky headers, but keep data cards solid surfaceSecondary for clarity.",
+    "For the Vault screen, ensure the AI summary section is visually distinct (e.g., using a brandTertiary background tint).",
+    "Ensure the hero section on the Dashboard uses a subtle gradient or brand tint to elevate the key financial metrics.",
+    "Add proper loading, error, and empty states for all data-driven screens.",
+    "Apply gradient scrims (Layer 1 with 3-stop vertical fade) anywhere text is overlaid on the abstract background image (e.g., Auth screen)."
+  ]
+}
